@@ -1,5 +1,5 @@
 import axios from "axios";
-import { API_ENDPOINTS } from "@/constants/apiEndpoints.constant";
+import { API_ENDPOINTS } from "../../../constants/apiEndpoints.constant";
 
 import type {
   LoginRequest,

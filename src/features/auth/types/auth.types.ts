@@ -5,7 +5,7 @@ export interface User {
     name: string;
     email: string;
     role: UserRole;
-    isVarified: boolean;
+    isVerified: boolean;
     isApproved: boolean;
 }
 
@@ -31,7 +31,7 @@ export interface RegisterEmployeeRequest {
     password: string;
 }
 
-export interface VerifyEmailRsquest {
+export interface VerifyEmailRequest {
     email: string;
     otp: string
 }
@@ -40,7 +40,7 @@ export interface ResendOtpRequest {
     email: string;
 }
 
-export interface ForgetPasswordRequest {
+export interface ForgotPasswordRequest {
     email: string;
 }
 
@@ -49,7 +49,7 @@ export interface VerifyResetOtpRequest {
     otp: string;
 }
 
-export interface ResetPasswordREquest {
+export interface ResetPasswordRequest {
     token: string;
     password: string;
 }
